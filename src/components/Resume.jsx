@@ -5,8 +5,8 @@ const education = [
   {
     degree: 'M.S. in Artificial Intelligence',
     institution: 'Southwest Baptist University, Bolivar, MO',
-    period: 'Jan 2026 – Present',
-    description: 'Deep study of machine learning, cognitive systems, neural network designs, and AI agentic automation structures.'
+    period: 'Jan 2026 – Expected Dec 2028',
+    description: 'Graduate study in artificial intelligence, machine learning, and agent-based automation systems.'
   },
   {
     degree: 'M.S. in Information Technology Management',
@@ -18,11 +18,15 @@ const education = [
 
 const certifications = [
   {
+    name: 'Kaggle / Google 5-Day AI Agents Intensive',
+    year: '2026'
+  },
+  {
     name: 'Anthropic — Claude 101',
     year: '2026'
   },
   {
-    name: 'AI Fluency: Framework & Foundations',
+    name: 'Anthropic — AI Fluency: Framework & Foundations',
     year: '2026'
   }
 ];
@@ -35,7 +39,7 @@ export default function Resume() {
         <div className="glass-chip inline-flex items-center gap-2 px-4 py-1.5 rounded-full mb-6">
           <span className="text-xs font-semibold tracking-widest uppercase text-gray-600">My Credentials</span>
         </div>
-        <SplitText text="Frontend Developer & AI Agent Resume" className="font-display font-bold text-3xl md:text-4xl text-gray-900 tracking-tight" tag="h2" delay={30} />
+        <SplitText text="Full Stack Java & AI Engineer Resume" className="font-display font-bold text-3xl md:text-4xl text-gray-900 tracking-tight" tag="h2" delay={30} />
         <div className="w-12 h-1 bg-gray-900 rounded-full mt-6" />
       </div>
 
@@ -104,10 +108,10 @@ export default function Resume() {
       <div className="liquid-glass p-8 md:p-12 rounded-3xl flex flex-col md:flex-row items-center justify-between gap-8">
         <div className="text-center md:text-left max-w-xl">
           <h3 className="font-display font-bold text-xl md:text-2xl text-gray-900 mb-2">
-            Frontend Developer & AI Agent Resume
+            Full Stack Java &amp; AI Engineer Resume
           </h3>
           <p className="text-gray-600 text-sm font-sans leading-relaxed">
-            This resume highlights my frontend development experience, AI agent orchestration project, Igris AI Commander capstone, technical skills, education, and AI learning certifications.
+            Covers 4+ years of Spring Boot microservices, React.js, AWS EKS, Red Hat OpenShift, and Generative AI experience across Vanguard Group, Insight Global (CVS Health), and Infosys, alongside MCP agent projects (Igris AI Commander, IBot), education, and certifications.
           </p>
         </div>
 

@@ -3,28 +3,40 @@ import { Calendar, Briefcase, ChevronRight } from 'lucide-react';
 
 const experiences = [
   {
-    role: 'Junior Frontend Developer',
-    company: 'Vanguard — Malvern, PA',
-    period: 'Aug 2024 – Sep 2025',
-    description: 'Frontend contributions to a financial web application.',
+    role: 'Full Stack Java Developer',
+    company: 'Vanguard Group',
+    period: 'Nov 2024 – Dec 2025',
+    description: 'Digital Wealth Management Platform — portfolios, transactions, market data, fund transfers.',
     achievements: [
-      'Built and updated user interface components on a financial web application using React.js, JavaScript, HTML, and CSS.',
-      'Collaborated with developers in an Agile team on feature work and defect fixes.',
-      'Managed code using Git and followed team development practices.'
+      'Developed Spring Boot microservices and REST APIs for portfolio management, transaction history, and fund transfers, with React.js frontend components integrated to those APIs.',
+      'Added Redis caching and asynchronous processing to improve API response times; built event-driven Node.js middleware for real-time transaction updates and push notifications.',
+      'Contributed to Generative AI features (investment summaries, chatbot interactions) using Amazon Bedrock and OpenAI APIs.',
+      'Supported deployments on AWS EKS, maintained Terraform configurations, and used Jenkins CI/CD and the ELK Stack for builds, logging, and troubleshooting; supported OAuth 2.0 security.'
     ],
-    tech: ['React.js', 'JavaScript', 'HTML', 'CSS', 'Git', 'Agile']
+    tech: ['Java', 'Spring Boot', 'React.js', 'Node.js', 'Redis', 'Amazon Bedrock', 'OpenAI APIs', 'AWS EKS', 'Terraform', 'Jenkins', 'ELK Stack', 'OAuth 2.0']
   },
   {
-    role: 'Software Development Intern',
-    company: 'Infosys — Bengaluru, India',
-    period: 'Mar 2022 – Dec 2022',
-    description: 'Internship focused on frontend web development for a legacy application modernization effort.',
+    role: 'Java Backend Developer',
+    company: 'Insight Global (Client: CVS Health), USA',
+    period: 'May 2023 – Nov 2024',
+    description: 'CVS ExtraCare Loyalty Program — personalized offers and rewards platform.',
     achievements: [
-      'Built and modified UI components using React.js, HTML, CSS, and JavaScript as part of a legacy application modernization effort.',
-      'Identified and fixed UI and functionality defects during feature testing.',
-      'Used Git for version control within an Agile team.'
+      'Contributed to migrating Spring Boot microservices from PCF to Red Hat OpenShift using Docker and Kubernetes (ConfigMaps, Secrets, deployment configs); supported Java and Spring Boot upgrades.',
+      'Developed REST APIs with Spring Boot, documented in Swagger/OpenAPI; moved in-memory caching to Redis, added RabbitMQ messaging, and used Resilience4j circuit breakers.',
+      'Wrote JUnit, Mockito, and Cucumber tests with JaCoCo coverage; fixed vulnerabilities and SonarQube findings in Jenkins pipelines.'
     ],
-    tech: ['React.js', 'JavaScript', 'HTML', 'CSS', 'Git', 'Agile']
+    tech: ['Java', 'Spring Boot', 'Red Hat OpenShift', 'Docker', 'Kubernetes', 'Redis', 'RabbitMQ', 'Resilience4j', 'Swagger/OpenAPI', 'JUnit', 'Mockito', 'Cucumber', 'SonarQube']
+  },
+  {
+    role: 'Software Engineer (Junior Java Full Stack Developer)',
+    company: 'Infosys, India',
+    period: 'Nov 2020 – Dec 2022',
+    description: 'Payment Processing Application Modernization — financial services.',
+    achievements: [
+      'Helped migrate legacy payment modules to Spring Boot microservices (Java 8); developed REST endpoints and Angular/React.js components connected to MySQL and Cassandra.',
+      'Supported OAuth 2.0 with Spring Security; wrote JUnit tests, fixed SonarQube issues and QA defects; used Maven, Git, Jenkins, and GitLab CI/CD in an Agile team.'
+    ],
+    tech: ['Java 8', 'Spring Boot', 'Spring Security', 'Angular', 'React.js', 'MySQL', 'Cassandra', 'OAuth 2.0', 'JUnit', 'Maven', 'Jenkins', 'GitLab CI/CD']
   }
 ];
 

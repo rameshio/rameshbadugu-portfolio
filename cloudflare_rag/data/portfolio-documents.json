@@ -5,31 +5,39 @@
     "title": "Ramesh Badugu — Profile & Summary",
     "section": "profile",
     "page": 1,
-    "content": "Ramesh Badugu is a Frontend Developer and AI Agent Builder based in the United States (Remote Available). He builds accessible React interfaces and practical AI workflows. His background spans production web development at Vanguard and Infosys, alongside M.S. graduate study in Artificial Intelligence and hands-on agent orchestration, human-in-the-loop workflows, and LangChain/Cloudflare RAG engineering. Contact: Email rameshbadugums@gmail.com, Phone +1 908 309 5257, LinkedIn https://linkedin.com/in/rameshbadugu, GitHub https://github.com/rameshio, Website https://rameshbaduguai.com."
+    "content": "Ramesh Badugu is a Full Stack Java Developer with 4+ years of experience building Spring Boot microservices, REST APIs, and React.js frontends for financial services and retail healthcare, now moving into AI engineering and agent-based automation. Experienced with AWS EKS, Docker, Kubernetes, Terraform, Redis, RabbitMQ, CI/CD, and Generative AI integration (Amazon Bedrock, OpenAI APIs). Builds AI agents with MCP and is pursuing an M.S. in Artificial Intelligence. Contact: Email rameshbadugums@gmail.com, Phone +1 908 309 5257, LinkedIn https://linkedin.com/in/rameshbadugu, GitHub https://github.com/rameshio, Website https://rameshbaduguai.com."
   },
   {
     "id": "portfolio-experience-vanguard",
     "source": "Portfolio_Experience.md",
-    "title": "Vanguard — Junior Frontend Developer",
+    "title": "Vanguard Group — Full Stack Java Developer",
     "section": "experience",
     "page": 1,
-    "content": "Junior Frontend Developer at Vanguard (Malvern, PA) from Aug 2024 to Sep 2025. Contributed to frontend development on a financial web application. Built and updated user interface components using React.js, JavaScript, HTML, and CSS. Collaborated with developers in an Agile team on feature work and defect fixes, and managed code using Git following team development practices."
+    "content": "Full Stack Java Developer at Vanguard Group (Nov 2024 – Dec 2025) on the Digital Wealth Management Platform (portfolios, transactions, market data, fund transfers). Developed Spring Boot microservices and REST APIs for portfolio management, transaction history, and fund transfers, with React.js frontend components integrated to those APIs. Added Redis caching and asynchronous processing to improve API response times; built event-driven Node.js middleware for real-time transaction updates and push notifications. Contributed to Generative AI features (investment summaries, chatbot interactions) using Amazon Bedrock and OpenAI APIs. Supported deployments on AWS EKS, maintained Terraform configurations, and used Jenkins CI/CD and the ELK Stack for builds, logging, and troubleshooting; supported OAuth 2.0 security."
+  },
+  {
+    "id": "portfolio-experience-cvs",
+    "source": "Portfolio_Experience.md",
+    "title": "Insight Global (Client: CVS Health) — Java Backend Developer",
+    "section": "experience",
+    "page": 2,
+    "content": "Java Backend Developer at Insight Global (Client: CVS Health), USA (May 2023 – Nov 2024) on the CVS ExtraCare Loyalty Program (personalized offers and rewards platform). Contributed to migrating Spring Boot microservices from PCF to Red Hat OpenShift using Docker and Kubernetes (ConfigMaps, Secrets, deployment configs); supported Java and Spring Boot upgrades. Developed REST APIs with Spring Boot, documented in Swagger/OpenAPI; moved in-memory caching to Redis, added RabbitMQ messaging, and used Resilience4j circuit breakers. Wrote JUnit, Mockito, and Cucumber tests with JaCoCo coverage; fixed vulnerabilities and SonarQube findings in Jenkins pipelines."
   },
   {
     "id": "portfolio-experience-infosys",
     "source": "Portfolio_Experience.md",
-    "title": "Infosys — Software Development Intern",
+    "title": "Infosys — Software Engineer (Junior Java Full Stack Developer)",
     "section": "experience",
-    "page": 2,
-    "content": "Software Development Intern at Infosys (Bengaluru, India) from Mar 2022 to Dec 2022. Focused on frontend web development for a legacy application modernization effort. Built and modified UI components using React.js, HTML, CSS, and JavaScript, identified and fixed UI and functionality defects during feature testing, and used Git for version control within an Agile team."
+    "page": 3,
+    "content": "Software Engineer (Junior Java Full Stack Developer) at Infosys, India (Nov 2020 – Dec 2022) on Payment Processing Application Modernization for financial services. Helped migrate legacy payment modules to Spring Boot microservices (Java 8); developed REST endpoints and Angular/React.js components connected to MySQL and Cassandra. Supported OAuth 2.0 with Spring Security; wrote JUnit tests, fixed SonarQube issues and QA defects; used Maven, Git, Jenkins, and GitLab CI/CD in an Agile team."
   },
   {
     "id": "portfolio-igris",
     "source": "Portfolio_Igris_Capstone.md",
-    "title": "Igris AI Commander — Capstone Project",
+    "title": "Igris AI Commander — Telegram AI Agent",
     "section": "projects",
     "page": 1,
-    "content": "Igris AI Commander (Kaggle / Google AI Agents Intensive — Vibe Coding Capstone, Concierge Agents track). A Telegram-based personal AI agent orchestrator that manages Gmail summaries, job scouting, and approvals from a single control center. Engineered with a human-in-the-loop approval layer so sensitive or destructive actions like sending emails, applying to jobs, deleting, or archiving require explicit confirmation before running. Built in Node.js and TypeScript using Telegram Bot API, Gmail API, OAuth 2.0, Playwright browser automation, and a local Ollama gemma3:4b model running under PM2, structured into skills, specs, policies, tests, and eval folders. Repository: https://github.com/rameshio/igris-ai-commander-capstone."
+    "content": "Igris AI Commander — Telegram AI Agent (Kaggle / Google capstone). Built an AI agent that automates Gmail summaries, job scouting, and approvals from one Telegram control center using MCP tools, OAuth, a local LLM (Ollama), and Playwright, with a human-in-the-loop approval layer and tests/evals. Repository: https://github.com/rameshio/igris-ai-commander-capstone."
   },
   {
     "id": "portfolio-projects-and-skills",
@@ -37,7 +45,7 @@
     "title": "Projects & Technical Skills",
     "section": "skills",
     "page": 1,
-    "content": "Technical Skills — Frontend: React.js, JavaScript, HTML, CSS, Tailwind CSS, Vite. AI & Agents: AI agents, agent orchestration, human-in-the-loop workflows, prompt engineering, tool use, task decomposition, local LLMs, Ollama, gemma3, LangChain RAG. Backend & Automation: Node.js, TypeScript, FastAPI, Cloudflare Workers, Telegram Bot API, Gmail API, OAuth 2.0, Playwright, browser automation. Tools & Practices: Git, GitHub, Google Antigravity, PM2, VS Code, Agile, Scrum. Other Portfolio Projects: Frontend Portfolio Redesign (React, Vite, Tailwind CSS, Node.js, Serverless API, EmailJS) and AI Tools & Automation Learning (Claude, ChatGPT, Gemini, local LLMs, prompt engineering, AI agents)."
+    "content": "Projects: IBot — Multi-Agent Desktop Assistant (building a multi-agent desktop app using Electron, React, Vite where each bot runs with its own agent computer, developed with OpenAI Codex; Repository: https://github.com/rameshio/OpenIbot); Igris AI Commander (Telegram AI Agent with MCP, OAuth, Ollama, Playwright, human-in-the-loop approvals); Portfolio & Cloudflare RAG Assistant (React, Vite, Tailwind CSS, Vercel serverless APIs, Cloudflare Workers & Vectorize). Technical Skills — Backend & Frontend: Java 8+, Spring Boot, Spring Security, Spring Cloud Stream, Microservices, REST APIs, Node.js, TypeScript, JavaScript, SQL, React.js, Angular, HTML5, CSS3. Cloud & Infrastructure: AWS (EKS), Red Hat OpenShift, PCF, Docker, Kubernetes, Terraform, Redis, RabbitMQ, MySQL, Cassandra, Keycloak, OAuth 2.0, Resilience4j. DevOps & Testing: Jenkins, GitLab CI/CD, ELK Stack, Maven, Git, SonarQube, JUnit, Mockito, Cucumber, JaCoCo, Postman, Swagger/OpenAPI, JIRA. AI & Agents: Generative AI (Amazon Bedrock, OpenAI APIs), AI agents, MCP, prompt engineering, human-in-the-loop approvals, Playwright, Ollama; foundational knowledge of RAG, LangChain, LangGraph."
   },
   {
     "id": "portfolio-education-certs",
@@ -45,6 +53,6 @@
     "title": "Education & Certifications",
     "section": "education",
     "page": 1,
-    "content": "Education: M.S. in Artificial Intelligence at Southwest Baptist University, Bolivar, MO (Jan 2026 – Present), studying machine learning, cognitive systems, neural network designs, and AI agentic automation structures. M.S. in Information Technology Management at Concordia University, St. Paul, MN (Jan 2023 – May 2024), focused on IT governance, strategic management, enterprise technology alignment, and secure information systems. Certifications: Anthropic — Claude 101 (2026) and AI Fluency: Framework & Foundations (2026)."
+    "content": "Education: M.S. in Artificial Intelligence at Southwest Baptist University, Bolivar, MO (Jan 2026 – Expected Dec 2028). M.S. in Information Technology Management at Concordia University, St. Paul, MN (Jan 2023 – May 2024). Certifications: Kaggle / Google 5-Day AI Agents Intensive (2026), Anthropic Claude 101, Anthropic AI Fluency: Framework & Foundations."
   }
 ]

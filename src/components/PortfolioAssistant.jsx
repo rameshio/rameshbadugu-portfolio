@@ -16,7 +16,7 @@ const WELCOME_MESSAGE = {
   id: 'welcome',
   role: 'assistant',
   content:
-    "Hi! I'm Ramesh's portfolio assistant. Ask me about his frontend work at Vanguard and Infosys, Igris AI Commander, AI/LangChain stack, education, or how to reach him.",
+    "Hi! I'm Ramesh's portfolio assistant. Ask me about his 4+ years of Full Stack Java & React experience (Vanguard Group, Insight Global / CVS Health, Infosys), AWS/Kubernetes cloud skills, Igris AI Commander, IBot, education, or how to reach him.",
   actions: [
     { label: 'View Experience', href: '#experience' },
     { label: 'Download Resume', href: '/resume/Ramesh_Badugu_Resume.pdf', download: true },
@@ -25,7 +25,7 @@ const WELCOME_MESSAGE = {
 
 const QUICK_PROMPTS = [
   'Summarize his experience',
-  'Tell me about Igris AI Commander',
+  'Tell me about Igris & IBot',
   'What is his tech stack?',
   'Education & certifications',
   'How can I contact Ramesh?',

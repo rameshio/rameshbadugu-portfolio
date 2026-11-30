@@ -16,15 +16,15 @@ export default function About() {
 
       <div className="max-w-4xl mx-auto space-y-8 text-center md:text-left">
         <p className="text-gray-600 font-sans leading-relaxed text-lg">
-          I am a developer pursuing an M.S. in Artificial Intelligence, with frontend web development experience using React.js, JavaScript, HTML, and CSS. My current focus is AI agents, agent orchestration, human-in-the-loop workflows, and practical AI systems that are safe and explainable.
+          I am a Full Stack Java Developer with 4+ years of experience building Spring Boot microservices, REST APIs, and React.js frontends across financial services (Vanguard Group, Infosys) and retail healthcare (CVS Health via Insight Global), while pursuing an M.S. in Artificial Intelligence.
         </p>
         
         <p className="text-gray-600 font-sans leading-relaxed text-lg">
-          My main project, Igris AI Commander, is a Telegram-based AI agent orchestrator that manages Gmail summaries, job scouting, and approvals from a single control center. It combines Node.js, TypeScript, Telegram Bot API, Gmail API, OAuth, Playwright browser automation, local LLMs, and PM2.
+          My engineering background spans cloud-native infrastructure and delivery—including AWS EKS, Red Hat OpenShift, Docker, Kubernetes, Terraform, Redis, RabbitMQ, OAuth 2.0, and CI/CD pipelines—as well as integrating Generative AI features using Amazon Bedrock and OpenAI APIs.
         </p>
 
         <p className="text-gray-600 font-sans leading-relaxed text-lg">
-          I am interested in building practical AI systems where agents, tools, APIs, and humans work together responsibly.
+          Alongside enterprise backend and frontend engineering, I build MCP-powered AI agents and human-in-the-loop automation systems, including Igris AI Commander (Telegram AI agent) and IBot (a multi-agent desktop assistant).
         </p>
       </div>
     </section>

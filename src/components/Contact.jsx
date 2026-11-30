@@ -59,7 +59,7 @@ export default function Contact() {
               Let&apos;s build something useful
             </h3>
             <p className="text-gray-600 text-sm leading-relaxed font-sans mb-8">
-              Whether you want to discuss frontend development, AI workflows, or a collaboration opportunity, reach out. Let&apos;s start the conversation.
+              Whether you want to discuss Full Stack Java engineering, cloud microservices, React frontends, or AI agent workflows, reach out. Let&apos;s start the conversation.
             </p>
           </div>
 

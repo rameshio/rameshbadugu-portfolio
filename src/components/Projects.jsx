@@ -5,29 +5,28 @@ import { Terminal, BrainCircuit, ChevronRight, X } from 'lucide-react';
 
 const projectsData = [
   {
-    id: 2,
-    title: 'Frontend Portfolio Redesign',
+    id: 1,
+    title: 'Portfolio & Cloudflare RAG Assistant',
     icon: <Terminal size={24} className="text-gray-700" />,
-    description: 'Created a personal portfolio website to present my AI agent work, resume, frontend experience, contact information, and learning journey.',
+    description: 'Personal portfolio with a grounded RAG assistant backed by Cloudflare Workers AI, Vectorize, OpenRouter free-model fallbacks, and hardened Vercel serverless APIs.',
     points: [
-      'Designed a responsive, minimalist interface with clear content hierarchy and accessible interactions.',
-      'Connected GitHub, Vercel, and custom domain workflow.',
-      'Added a validated backend contact API, health checks, rate limiting, and server-side EmailJS delivery.',
-      'Used AI coding tools to improve layout, debug UI issues, and keep content aligned with my resume.'
+      'Built a responsive React + Vite + Tailwind CSS portfolio deployed on Vercel with strict CSP and security headers.',
+      'Implemented Cloudflare Workers + Vectorize semantic search over resume and portfolio documents with constant-time Bearer auth and rate limiting.',
+      'Added server-side /api/chat and /api/contact endpoints with Upstash Redis rate limiting, payload caps, action link allowlists, and EmailJS delivery.'
     ],
-    tech: ['React', 'Vite', 'Tailwind CSS', 'Node.js', 'Serverless API', 'EmailJS']
+    tech: ['React', 'Vite', 'Tailwind CSS', 'Cloudflare Workers', 'Vectorize', 'Node.js', 'Upstash Redis']
   },
   {
-    id: 3,
-    title: 'AI Tools & Automation Learning',
+    id: 2,
+    title: 'Generative AI & Cloud Microservices',
     icon: <BrainCircuit size={24} className="text-gray-700" />,
-    description: 'Hands-on learning focused on AI agents, orchestration, prompt engineering, tool use, and automation workflows.',
+    description: 'Applied AI engineering combining enterprise Java/Spring Boot microservices with Amazon Bedrock, OpenAI APIs, MCP tooling, and foundational RAG/LangChain/LangGraph workflows.',
     points: [
-      'Practiced using Claude, ChatGPT, Gemini, local LLMs, and AI coding assistants.',
-      'Explored task decomposition, tool use, and human approval workflows.',
-      'Learned how AI agents can support email summaries, job tracking, browser tasks, and productivity workflows.'
+      'Integrated Generative AI investment summaries and chatbot interactions using Amazon Bedrock and OpenAI APIs in production.',
+      'Built cloud-native Spring Boot microservices deployed on AWS EKS and Red Hat OpenShift with Docker, Kubernetes, Redis, and RabbitMQ.',
+      'Continuing graduate research in M.S. in Artificial Intelligence focusing on agentic automation, RAG, LangChain, and LangGraph.'
     ],
-    tech: ['Claude', 'ChatGPT', 'Gemini', 'Local LLMs', 'Prompt Engineering', 'AI Agents']
+    tech: ['Java', 'Spring Boot', 'Amazon Bedrock', 'OpenAI APIs', 'AWS EKS', 'Kubernetes', 'LangChain', 'LangGraph']
   }
 ];
 
@@ -85,7 +84,7 @@ export default function Projects() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
           {projectsData.map((project) => (
             <article
               key={project.id}

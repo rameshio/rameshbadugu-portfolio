@@ -1,4 +1,4 @@
-import { ArrowRight, Download, Mail } from 'lucide-react';
+import { Mail } from 'lucide-react';
 import rameshProfile from '../assets/ramesh-profile.jpeg';
 import SplitText from './SplitText';
 
@@ -30,7 +30,7 @@ export default function Hero() {
 
           {/* Badges */}
           <div className="flex flex-wrap gap-2 mb-8">
-            {['React & Frontend', 'AI Agent Orchestration', 'Human-in-the-Loop'].map((badge) => (
+            {['Full Stack Java & React', 'Cloud & Microservices', 'AI Agents & MCP'].map((badge) => (
               <span key={badge} className="glass-chip px-3 py-1 rounded-full text-xs font-medium text-blue-700">
                 {badge}
               </span>
@@ -42,35 +42,16 @@ export default function Hero() {
           </p>
           
           <SplitText
-            text="Frontend Developer & AI Agent Builder"
+            text="Full Stack Java Developer & AI Engineer"
             className="font-display font-bold text-4xl sm:text-5xl md:text-6xl tracking-tight leading-[1.1] mb-6 text-gray-900"
             tag="h1"
             textAlign="left"
             delay={50}
           />
 
-          <p className="text-gray-600 text-base md:text-lg max-w-xl mb-10 leading-relaxed font-sans">
-            I build accessible React interfaces and practical AI workflows. My experience spans production web development at Vanguard and Infosys, while my current work explores safe agent orchestration through Igris AI Commander.
+          <p className="text-gray-600 text-base md:text-lg max-w-xl mb-8 leading-relaxed font-sans">
+            Full stack Java developer with 4+ years of experience building Spring Boot microservices, REST APIs, and React.js frontends for financial services and retail healthcare at Vanguard Group, Insight Global (CVS Health), and Infosys—now expanding into Generative AI and MCP-based agent automation.
           </p>
-
-          {/* Action CTAs */}
-          <div className="flex flex-wrap gap-4 mb-10">
-            <a
-              href="#igris" 
-              className="px-6 py-3 rounded-lg text-sm font-medium text-white bg-blue-700 hover:bg-blue-800 transition-colors flex items-center gap-2"
-            >
-              View Igris Project <ArrowRight size={16} />
-            </a>
-
-            <a
-              href="/resume/Ramesh_Badugu_Resume.pdf"
-              download="Ramesh_Badugu_Resume.pdf"
-              className="glass-chip px-6 py-3 rounded-lg text-sm font-medium text-gray-700 hover:bg-white/80 transition-colors flex items-center gap-2"
-            >
-              Download Resume <Download size={16} />
-            </a>
-            
-          </div>
 
           {/* Social Links */}
           <div className="flex items-center gap-4">
@@ -107,7 +88,7 @@ export default function Hero() {
             {/* Minimal Caption */}
             <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between">
               <span className="text-xs font-medium text-gray-900 bg-white/90 px-2.5 py-1 rounded-md backdrop-blur-sm border border-gray-200/50 shadow-sm">
-                Frontend Developer · AI M.S.
+                Full Stack Java · AI M.S.
               </span>
             </div>
           </div>

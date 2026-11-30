@@ -3,28 +3,44 @@ import { Code2, Cpu, Eye, Terminal } from 'lucide-react';
 
 const skillCategories = [
   {
-    title: 'Frontend',
+    title: 'Backend & Frontend',
+    icon: <Code2 className="text-gray-700" size={24} />,
+    description: 'Building Spring Boot microservices, REST APIs, and modern UIs.',
+    skills: [
+      'Java 8+', 'Spring Boot', 'Spring Security', 'Spring Cloud Stream',
+      'Microservices', 'REST APIs', 'Node.js', 'TypeScript',
+      'JavaScript', 'SQL', 'React.js', 'Angular', 'HTML5', 'CSS3'
+    ]
+  },
+  {
+    title: 'Cloud & Infrastructure',
     icon: <Cpu className="text-gray-700" size={24} />,
-    description: 'Building modern and responsive interfaces.',
-    skills: ['React.js', 'JavaScript', 'HTML', 'CSS']
+    description: 'Deploying resilient cloud-native services and data pipelines.',
+    skills: [
+      'AWS (EKS)', 'Red Hat OpenShift', 'PCF', 'Docker',
+      'Kubernetes', 'Terraform', 'Redis', 'RabbitMQ',
+      'MySQL', 'Cassandra', 'Keycloak', 'OAuth 2.0', 'Resilience4j'
+    ]
+  },
+  {
+    title: 'DevOps & Testing',
+    icon: <Terminal className="text-gray-700" size={24} />,
+    description: 'CI/CD automation, observability, and automated test coverage.',
+    skills: [
+      'Jenkins', 'GitLab CI/CD', 'ELK Stack', 'Maven',
+      'Git', 'SonarQube', 'JUnit', 'Mockito',
+      'Cucumber', 'JaCoCo', 'Postman', 'Swagger/OpenAPI', 'JIRA'
+    ]
   },
   {
     title: 'AI & Agents',
     icon: <Eye className="text-gray-700" size={24} />,
-    description: 'Orchestrating practical AI systems.',
-    skills: ['AI agents', 'agent orchestration', 'human-in-the-loop workflows', 'prompt engineering', 'tool use', 'task decomposition', 'local LLMs', 'Ollama', 'gemma3']
-  },
-  {
-    title: 'Backend & Automation',
-    icon: <Terminal className="text-gray-700" size={24} />,
-    description: 'Connecting tools and APIs securely.',
-    skills: ['Node.js', 'TypeScript', 'Telegram Bot API', 'Gmail API', 'OAuth 2.0', 'Playwright', 'browser automation']
-  },
-  {
-    title: 'Tools & Practices',
-    icon: <Code2 className="text-gray-700" size={24} />,
-    description: 'Development, deployment, and process.',
-    skills: ['Git', 'GitHub', 'Google Antigravity', 'PM2', 'VS Code', 'Agile', 'Scrum']
+    description: 'Generative AI integration and MCP-based agent automation.',
+    skills: [
+      'Amazon Bedrock', 'OpenAI APIs', 'AI Agents', 'MCP',
+      'Prompt Engineering', 'Human-in-the-Loop Approvals', 'Playwright',
+      'Ollama', 'RAG (Foundational)', 'LangChain', 'LangGraph'
+    ]
   }
 ];
 

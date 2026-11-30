@@ -48,7 +48,7 @@ export default function App() {
               Ramesh<span className="text-gray-400 font-medium">Badugu</span>
             </a>
             <p className="text-xs text-gray-500 mt-2 max-w-sm leading-relaxed font-sans">
-              Frontend Developer and AI Master's student building practical AI agents, orchestration workflows, and human-in-the-loop systems.
+              Full Stack Java Developer and M.S. in AI candidate building Spring Boot microservices, React frontends, Generative AI integrations, and MCP-based agent workflows.
             </p>
           </div>
 
